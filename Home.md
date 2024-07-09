@@ -1,7 +1,9 @@
-Welcome to the Vertical Slice wiki!
+# Welcome to the Vertical Slice wiki!
 
-1-tab na Dat je Een class Maak
+> [!NOTE]
+> This was a School project. 
 
-Pascal Case: class Names, Methods, Functions
+### here can you find everything about the rules and Descriptions of the repository.
 
-camelCase: parameters, arguments, method Variables, Function Variables
+[Branch Rules](https://github.com/merlijn1411/VerticalSlice/wiki/Branch-Rules) | [Description]() | [To-Do-List](https://github.com/merlijn1411/VerticalSlice/wiki/Code-Conventions)
+| --- | --- | --- |
