@@ -1,3 +1,6 @@
+> [!NOTE]
+> Before your selfmade branch will merge with Develop you have to make a Pull request first. So a Code Reviewer can review the changes you made to prevent Merge Conflicts
+
 ![Image of Git branches](https://media.geeksforgeeks.org/wp-content/uploads/20220214111206/gitFlow.jpg)
 
 We work in 5 different branches:
